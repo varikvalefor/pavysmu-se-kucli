@@ -259,7 +259,7 @@ Smuvanbi = {!!}
 
 \subsection{le su'u jimpe kei se ctaipe / The Type regarding Understanding}
 \paragraph{la .lojban.}
-ni'o ga jo ctaipe la'e zoi zoi.\ \F{Setesejimpe} \B p \B x\ .zoi.\ gi lo me'oi .\B p.\ prenu cu jimpe fi la'e zoi.\ \B x\ .zoi.
+ni'o ga jo ctaipe la'e zoi zoi.\ \F{Setesejimpe} \B p \B x\ .zoi.\ gi lo me'oi .\B p.\ prenu cu jimpe fi la'e zoi zoi.\ \B x\ .zoi.
 
 \paragraph{English}
 A term of \F{Setesejimpe} \B p \B x exists iff \B x is understood by the \B p prenu.
