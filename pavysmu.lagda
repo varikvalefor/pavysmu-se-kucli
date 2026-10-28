@@ -530,10 +530,7 @@ pretiPe'a' b Pb g p₁ p₂ C = Fasnu-¬ {A = SLB} {f} S ¬S
                 (let ps = PavysmuTegerna.ps $ Pb g in
                  ≡.subst
                   (λ s → IsSmuni b s g p₂ bs)
-                  (Pavysmu.nis
-                    (ps p₁ sb₁)
-                    s
-                    isS)
+                  (Pavysmu.nis (ps p₁ sb₁) s isS)
                   (Pavysmu.is $ ps p₂ sb)))))
         f
         (Fasnu×
