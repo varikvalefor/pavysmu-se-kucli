@@ -208,8 +208,8 @@ Fasnu-¬ : ∀ {a} → {A : Set a}
 Fasnu-¬ = {!!}
 
 Fasnu-Imp : ∀ {a b} → {A : Set a} → {B : Set b}
+          → {f : Fasnu}
           → (A → B)
-          → (f : Fasnu)
           → FasnuI f A
           → FasnuI f B
 Fasnu-Imp = {!!}
@@ -525,6 +525,7 @@ pretiPe'a' b Pb g p₁ p₂ C = Fasnu-¬ {A = SLB} {f} S ¬S
        Fasnu-Imp
         {A = Selbau p₁ b × Selbau p₂ b × Sm}
         {B = SLB}
+        {f}
         (λ (sb₁ , sb , isS)
           → (Jimpe→Slabu
               {x = s}
@@ -535,7 +536,6 @@ pretiPe'a' b Pb g p₁ p₂ C = Fasnu-¬ {A = SLB} {f} S ¬S
                   (λ s → IsSmuni b s g p₂ bs)
                   (Pavysmu.nis (ps p₁ sb₁) s isS)
                   (Pavysmu.is $ ps p₂ sb)))))
-        f
         (Fasnu×
           {A = Selbau p₁ b}
           {B = Selbau p₂ b × Sm}
@@ -578,12 +578,12 @@ C→¬P b g _ p₂ C ps = Fasnu-¬ {A = Slabu s p₂} {f} S ¬S
   S = (Fasnu-Imp
         {A = Pavysmu b g s p₂}
         {B = Slabu s p₂}
+        {f}
         (λ ps' →
           (Jimpe→Slabu
             {x = s}
             {p = p₂}
             (Smuni→Jimpe* $ Pavysmu.is ps')))
-        f
         ps)
     where
     Smuni→Jimpe* : IsSmuni b s g p₂ $ banguSmuvanbi b
