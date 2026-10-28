@@ -359,18 +359,16 @@ record Pavysmu (b : Bangu)
 
 \subsection{lo se ctaipe co su'u lo selsku cu pavysmu / The Types regarding Utterances which are Semantically Unambiguous}
 \paragraph{la .lojban.}
-ni'o ga jo ctaipe la'e zoi zoi.\ \F{PavysmuTegerna} \B b \B g .zoi.\ gi lo su'o co'e cu pavysmu zo'e ja la'e zo'oi .\B g.\ lo ro prenu je ke selbau be zo'e ja la'e zo'oi .\B g.\ va'o tu'a la'e zo'oi .\B b.
+ni'o ga jo ctaipe la'e zoi zoi.\ \AgdaRecord{PavysmuTegerna} \B b \B g .zoi.\ gi lo su'o co'e cu pavysmu zo'e ja la'e zo'oi .\B g.\ lo ro prenu je ke selbau be zo'e ja la'e zo'oi .\B g.\ va'o tu'a la'e zo'oi .\B b.
 
 \paragraph{English}
-If-and-only-if a term of \F{PavysmuTegerna} \B b \B g exists, then \B g is semantically unambiguous/precise (under the \B b context) to all prenu which use \B b, and the meaning is common to all prenu which use \B b.
+If-and-only-if a term of \AgdaRecord{PavysmuTegerna} \B b \B g exists, then \B g is semantically unambiguous/precise (under the \B b context) to all prenu which use \B b, and the meaning is common to all prenu which use \B b.
 
 \begin{code}
-PavysmuTegerna : (b : Bangu) → (s : Tegerna b) → Set
-PavysmuTegerna b s = (Σ
-                       Smuni
-                       (λ sm → (p : Prenu)
-                             → Selbau p b
-                             → Pavysmu b s sm p))
+record PavysmuTegerna (b : Bangu) (s : Tegerna b) : Set where
+  field
+    sm : Smuni
+    ps : (p : Prenu) → Selbau p b → Pavysmu b s sm p
 \end{code}
 
 \subsection{lo se ctaipe co su'u pavysmu bangu / The Types regarding Semantically Unambiguous Languages}
@@ -489,8 +487,8 @@ pretiPe'a : {b : Bangu}
                     × Slabu sm p))
 pretiPe'a {b} Pb s p S = sm , (Ps , jimpe , slabu)
   where
-  sm = Σ.proj₁ $ Pb s
-  Ps = Σ.proj₂ (Pb s) p S
+  sm = PavysmuTegerna.sm $ Pb s
+  Ps = PavysmuTegerna.ps (Pb s) p S
   jimpe = Smuni→Jimpe b sm s p $ Pavysmu.is Ps
   slabu = (Jimpe→Slabu
             {x = sm}
@@ -532,10 +530,10 @@ pretiPe'a' b Pb g p₁ p₂ C = Fasnu-¬ {A = SLB} {f} S ¬S
                 (≡.subst
                   (λ s → IsSmuni b s g p₂ bs)
                   (Pavysmu.nis
-                    (Σ.proj₂ (Pb g) p₁ sb₁)
+                    (PavysmuTegerna.ps (Pb g) p₁ sb₁)
                     s
                     isS)
-                  (Pavysmu.is $ Σ.proj₂ (Pb g) p₂ sb)))))
+                  (Pavysmu.is $ PavysmuTegerna.ps (Pb g) p₂ sb)))))
         f
         (Fasnu×
           {A = Selbau p₁ b}
