@@ -352,9 +352,9 @@ record Pavysmu (b : Bangu)
                where
   field
     is : IsSmuni b sm st p (banguSmuvanbi b)
-    nis : (sm' : Smuni)
-        → IsSmuni b sm' st p $ banguSmuvanbi b
-        → sm ≡ sm'
+    sm⇒≡ : (sm' : Smuni)
+         → IsSmuni b sm' st p $ banguSmuvanbi b
+         → sm ≡ sm'
 \end{code}
 
 \subsection{lo se ctaipe co su'u lo selsku cu pavysmu / The Types regarding Utterances which are Semantically Unambiguous}
@@ -534,7 +534,7 @@ pretiPe'a' b Pb g p₁ p₂ C = Fasnu-¬ {A = SLB} {f} S ¬S
                 (let ps = PavysmuTegerna.ps $ Pb g in
                  ≡.subst
                   (λ s → IsSmuni b s g p₂ bs)
-                  (Pavysmu.nis (ps p₁ sb₁) s isS)
+                  (Pavysmu.sm⇒≡ (ps p₁ sb₁) s isS)
                   (Pavysmu.is $ ps p₂ sb)))))
         (Fasnu×
           {A = Selbau p₁ b}
