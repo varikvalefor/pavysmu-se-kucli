@@ -274,7 +274,7 @@ Setesejimpe = {!!}
 ni'o ga jo ctaipe la'e zoi zoi.\ \F{Slabu} \B x \B p\ .zoi.\ gi lo me'oi .\B p.\ prenu cu se slabu la'e zoi.\ \B x\ .zoi.
 
 \paragraph{English}
-A term of \F{Slabu} \B p \B x exists iff \B x is familiar to the \B p prenu.
+A term of \F{Slabu} \B x \B p exists iff \B x is familiar to the \B p prenu.
 
 \begin{code}
 Slabu : ∀ {a} → {A : Set a} → A → Prenu → Set a
