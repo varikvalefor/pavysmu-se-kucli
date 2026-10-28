@@ -488,7 +488,7 @@ pretiPe'a : {b : Bangu}
               (λ sm → Pavysmu b s sm p
                     × Setesejimpe p s
                     × Slabu sm p))
-pretiPe'a {b} Pb s p S = sm , (Ps , jimpe , slabu)
+pretiPe'a {b} Pb s p S = sm , Ps , jimpe , slabu
   where
   sm = PavysmuTegerna.sm $ Pb s
   Ps = PavysmuTegerna.ps (Pb s) p S
