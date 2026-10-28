@@ -453,6 +453,9 @@ If-and-only-if a term of \F{Comm} \B p \B r \B g exists, then the \B p prenu com
 record Comm (b : Bangu) (p₁ p₂ : Prenu) (g : Tegerna b) : Set where
   VRICI_PLACEHOLDER_BULLSHIT_THING : Set
   VRICI_PLACEHOLDER_BULLSHIT_THING = {!!}
+  private
+    svb : Smuvanbi
+    svb = banguSmuvanbi b
   field
     f₀ f₁ : Fasnu
     smuni : Smuni
@@ -460,9 +463,9 @@ record Comm (b : Bangu) (p₁ p₂ : Prenu) (g : Tegerna b) : Set where
     f₀-selbau : FasnuI f₀ $ Selbau p₁ b
     f₀-selbau₂ : FasnuI f₀ $ Selbau p₂ b
     f₀-¬slabu : FasnuI f₀ $ ¬ Slabu smuni p₂
-    f₀-isSmuni : FasnuI f₀ $ IsSmuni b smuni g p₁ $ banguSmuvanbi b
+    f₀-isSmuni : FasnuI f₀ $ IsSmuni b smuni g p₁ svb
     f₁-selbau : FasnuI f₁ $ Selbau p₂ b
-    f₁-isSmuni : FasnuI f₁ $ IsSmuni b smuni g p₂ $ banguSmuvanbi b
+    f₁-isSmuni : FasnuI f₁ $ IsSmuni b smuni g p₂ svb
     vrc : VRICI_PLACEHOLDER_BULLSHIT_THING
 \end{code}
 
