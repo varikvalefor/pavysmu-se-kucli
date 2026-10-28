@@ -224,7 +224,7 @@ ni'o la'oi .\F{Prenu}.\ se ctaipe lo co'e ja sinxa be lo prenu\\
 
 \paragraph{English}
 \F{Prenu} is the type of representations/whatever of prenu.\\
-VARIK does not opine that prenu are terms of some type.  The non-opining is a religious thing.
+VARIK does not opine that prenu are terms of some type.  Not opining is a religious thing.
 
 \begin{code}
 Prenu : Set
