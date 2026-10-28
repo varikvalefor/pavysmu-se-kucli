@@ -527,13 +527,14 @@ pretiPe'a' b Pb g p₁ p₂ C = Fasnu-¬ {A = SLB} {f} S ¬S
               {x = s}
               {p₂}
               (Smuni→Jimpe*
-                (≡.subst
+                (let ps = PavysmuTegerna.ps $ Pb g in
+                 ≡.subst
                   (λ s → IsSmuni b s g p₂ bs)
                   (Pavysmu.nis
-                    (PavysmuTegerna.ps (Pb g) p₁ sb₁)
+                    (ps p₁ sb₁)
                     s
                     isS)
-                  (Pavysmu.is $ PavysmuTegerna.ps (Pb g) p₂ sb)))))
+                  (Pavysmu.is $ ps p₂ sb)))))
         f
         (Fasnu×
           {A = Selbau p₁ b}
