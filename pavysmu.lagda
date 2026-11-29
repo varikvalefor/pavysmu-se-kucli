@@ -119,7 +119,7 @@ li'u
 VARIK opines that a thing which precedes that VARIK hacks on the document is that VARIK sends (to a chatroom) the message of the quote block.
 
 \begin{quote}
-	VARIK is curious about whether (for all prenu $p_1$, for all prenu $p_2$, if $p_1$ and $p_2$ use a language which is semantically unambiguous and precise, then $p_1$ and $p_2$ are sufficient (for that $p_1$ does not state stuff which is new/unfamiliar to $p_2$) in resembling). \\
+	VARIK is curious about whether (for all prenu $p_1$, for all prenu $p_2$, if $p_1$ and $p_2$ use a language which is semantically unambiguous and precise, then $p_1$ and $p_2$ are sufficient (for that $p_1$ does not state stuff which is new/unfamiliar to $p_2$) in resembling).\\
 	VARIK considers using (for explaining the idea) a proof.
 
 	Additionally, VARIK opines that the cause of that (English and Lojban permit that VARIK communicates stuff regarding loving) is that English and Lojban are semantically ambiguous/vague.
