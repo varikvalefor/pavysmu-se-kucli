@@ -159,7 +159,7 @@ open import Relation.Binary.PropositionalEquality
 \subsubsection{la .lojban.}
 ni'o la'oi .\F{Fasnu}.\ se ctaipe lo sinxa be lo co'e fasnu\sds  .i tolsnuti fa le su'u smuvrici\sds  .i la .varik.\ cu jinvi le du'u la'oi .\F{Fasnu}.\ na jai steci le ro'onje munje
 
-.i pe'a cai ji'a ga jo ctaipe la'e zoi zoi.\ \F{FasnuI} \B f \B x .zoi. gi la'e zo'oi .\B f.\ nu ctaipe la'e zo'oi .\B x.
+.i pe'a cai ji'a ga jo ctaipe la'e zoi zoi.\ \F{FasnuI} \B f \B x .zoi.\ gi la'e zo'oi .\B f.\ nu ctaipe la'e zo'oi .\B x.
 
 \subsubsection{English}
 \F{Fasnu} is the type of representations of events or whatever.  Being vague is intentional.  VARIK opines that \F{Fasnu} is not specific/restricted to the physical universe.
