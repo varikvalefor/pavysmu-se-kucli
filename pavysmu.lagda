@@ -157,7 +157,7 @@ open import Relation.Binary.PropositionalEquality
 
 \subsection{le fasnu se ctaipe / The Event Type}
 \subsubsection{la .lojban.}
-ni'o la'oi .\F{Fasnu}.\ se ctaipe lo sinxa be lo co'e fasnu\sds  .i tolsnuti fa le su'u smuvrici\sds  .i la .varik. cu jinvi le du'u la'oi .\F{Fasnu}.\ na jai steci le ro'onje munje
+ni'o la'oi .\F{Fasnu}.\ se ctaipe lo sinxa be lo co'e fasnu\sds  .i tolsnuti fa le su'u smuvrici\sds  .i la .varik.\ cu jinvi le du'u la'oi .\F{Fasnu}.\ na jai steci le ro'onje munje
 
 .i pe'a cai ji'a ga jo ctaipe la'e zoi zoi.\ \F{FasnuI} \B f \B x .zoi. gi la'e zo'oi .\B f.\ nu ctaipe la'e zo'oi .\B x.
 
