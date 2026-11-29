@@ -444,10 +444,10 @@ Jimpe→Slabu = {!!}
 
 \subsection{le djuno rinka cusku se ctaipe / The Types Regarding Communicating New Information}
 \paragraph{la .lojban.}
-ni'o ga jo ctaipe la'e zoi zoi.\ \F{Comm} \B b \B p \B r \B g .zoi.\ gi ga je lo me'oi .\B p.\ prenu cu cusku la'e zo'oi .\B g.\ lo me'oi .\B r.\ prenu se ri'a lo nu lo me'oi .\B g.\ prenu cu jimpe fi le smuni be la'e zo'oi .\B g.\ bei lo me'oi .\B p.\ prenu\sds  .i la .varik.\ cu jinvi le du'u le me'oi .field.\ cu co'e ja jai frili lo prenu je ke jimpe be fi lo se ctaipe fancu
+ni'o ga jo ctaipe la'e zoi zoi.\ \AgdaRecord{Comm} \B b \B p \B r \B g .zoi.\ gi ga je lo me'oi .\B p.\ prenu cu cusku la'e zo'oi .\B g.\ lo me'oi .\B r.\ prenu se ri'a lo nu lo me'oi .\B g.\ prenu cu jimpe fi le smuni be la'e zo'oi .\B g.\ bei lo me'oi .\B p.\ prenu\sds  .i la .varik.\ cu jinvi le du'u le me'oi .field.\ cu co'e ja jai frili lo prenu je ke jimpe be fi lo se ctaipe fancu
 
 \paragraph{English}
-If-and-only-if a term of \F{Comm} \B p \B r \B g exists, then the \B p prenu communicates/says/writes (to the \B r prenu) \B g, and the \B r prenu receives the information, and the result is that the \B r prenu understands about the meaning (to the \B p prenu) of \B g.  VARIK opines that understanding about the fields is easy/whatever for prenu which are familiar with the type functions.
+If-and-only-if a term of \AgdaRecord{Comm} \B p \B r \B g exists, then the \B p prenu communicates/says/writes (to the \B r prenu) \B g, and the \B r prenu receives the information, and the result is that the \B r prenu understands about the meaning (to the \B p prenu) of \B g.  VARIK opines that understanding about the fields is easy/whatever for prenu which are familiar with the type functions.
 
 \begin{code}
 record Comm (b : Bangu) (p₁ p₂ : Prenu) (g : Tegerna b) : Set where
